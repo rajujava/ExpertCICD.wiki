@@ -49,14 +49,23 @@ How to rename?
 How to modify a file?
 
  git status
+
  git add .
+
  clear
+
  ls
+
  vi file1.txt
+
  git commit -m"commit" file4.txt
+
  git log
+
  git rm file1.txt
+
  git checkout 4d597c8
+
  git checkout master
  
 Branching
