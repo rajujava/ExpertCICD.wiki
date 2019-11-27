@@ -6,7 +6,7 @@ IT - 1
 DB - 1
 
 Integrate the code? -- PersonX --> Git
-===============================================
+
 Source to binary -- Build Integration  - PersonX - Ant, Maven, MSBuild
 	1. Multiple tech Java, C+, Ruby,
 	2. Multiple Modules
@@ -15,16 +15,16 @@ Source to binary -- Build Integration  - PersonX - Ant, Maven, MSBuild
 	3. Internal Dependency
 	4. External Dependency
 	5. BUild infrastructure
-====================================
+
 	30 times in a day
 Packagaing Mgtm - -- personx - rpmbuild, deb, installanywhere, installshidled, 
 		Diff OS - Windows, Linux( Ubanntu, Centos)
 		Diff App Server - Jobss, Weblogic, WS, Tomcat
 		Diff config
 		Diff System Architec
-==============================================
+
 Release, SNapshot, 
-==============================================
+
 Where are you going to store the package ---
 repository mgtm system - PersonX ---> Nexus | Artifactory | Nuget | Archiva
 		1. Prcess to store the artifact
@@ -51,7 +51,7 @@ yearly Release | Once in six month
 DEV, QA, ------
 
 Agile 
-=================
+
 DEV --> QA -- 2Weeks
 
 How do you improve the productity????
@@ -74,8 +74,14 @@ What is CI?
 
 Software Development Process
 
+What is CI?
+	Continous integ
+Auto Build + Auto Test + Imm feedback.
+
+
 Plan-> Coding -> SCA -> Build -> UT -> Pack -> Dep2Repo -> Dep2QA -> AT -> CC -> REL
--------------------------------------Integrat---------------------------------------
+Jira->Git->SonarQube->Maven->Junit->Jar->Nexus->Ansible->Sel->Jacoco> RELEASE
+
 				IMMEDIATE FEEDBACK
 
 WaterFall -> Once in a while --- 1 days/2 Days / 1 w / 1M / 1 Y
@@ -89,6 +95,7 @@ CI is process/concept
 Jenkins is CI tool
 teamcity is CI tool
 Bamboo is CI tool
+Other Tools - Teamcity, Bamboo, UBuild, 
 
 Jenkins help you to do everything automated/integrated/Immediate feedback
 Plan-> Coding -> SCA -> Build -> UT -> Pack -> Dep2Repo -> Dep2QA -> AT -> CC -> REL
