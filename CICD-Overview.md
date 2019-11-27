@@ -33,7 +33,6 @@ repository mgtm system - PersonX ---> Nexus | Artifactory | Nuget | Archiva
 		4. Artifact integrity
 		5. Available on demand
 		
-===============================================
 How can you deploy the package with so much of challenges?
 	1. 100s server
 	2. Each server is having diff set of OS
@@ -41,8 +40,8 @@ How can you deploy the package with so much of challenges?
 	4. Diff database
 	5. DEV,QA, PRE PROD, INT, PROD
 	6. Diff
-=========================================
-	minimal time...in one go...
+
+minimal time...in one go...
 		Personx - Chef | puppet | Ansible | Salt
 
 EARLIER
@@ -87,11 +86,10 @@ DevOps -> Every Code Commit / 1 hour
 CI is process/concept
 	AUTO B + AUTO TES + Imm Feedback
 
-===================================================
 Jenkins is CI tool
 teamcity is CI tool
 Bamboo is CI tool
-==============================================
+
 Jenkins help you to do everything automated/integrated/Immediate feedback
 Plan-> Coding -> SCA -> Build -> UT -> Pack -> Dep2Repo -> Dep2QA -> AT -> CC -> REL
 
@@ -104,11 +102,11 @@ Dep2Repo - Nexus, Artifactory,Nuget 	- Nexus
 Dep2QA -> Chef, Puppet, Ansible, Docker	- Puppet
 AT - Sel, QTP, HPQC			- Sel
 CC - Jacoco, Cobetura coverity		- Jacoc
-================================================================
+
 			JENKINS
 
 What is Jenkins?
-=============================
+
 	CI tool	
 	Free
 	OS
@@ -119,7 +117,7 @@ What is Jenkins?
 
 How to Install Jenkins?
 	JDK OR JRE
-==============================================
+
 How to setup a job in Jenkins?
 	
 	Where is your source code? - GIT(PATH) - SVN - CVS - TFS
@@ -133,7 +131,7 @@ How to setup a job in Jenkins?
 				Shell
 				Batch
 
-=====================================================
+
 	JOB 1 - 
 	Where is your source code? 
 	GIT - 
@@ -176,7 +174,7 @@ How to integrate
 		How to integrate maven+sele
 
 	Jenkins --- JAcoco
-==========================================================================
+
 IMMEDIATE FEEDBACK
 	EMAIL	
 		SMTP	
