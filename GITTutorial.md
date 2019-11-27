@@ -28,9 +28,9 @@ Using Editor
 Step 3 - Mving a file from Wrking Dir to Staging Area
 $ git add filename
 
-# username - git config user.name "Raju"
-# email - git config user.email "rajuk.bp@gmail.com"
-# git config --list
+username - git config user.name "Raju"
+email - git config user.email "rajuk.bp@gmail.com"
+git config --list
 
 Step 4 - Commit a file = Moving a changes from Staging to Repo
 $ git commit -m"adding my first file"
