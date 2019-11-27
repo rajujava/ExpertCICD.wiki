@@ -5,7 +5,6 @@ What is Git?
 	Distrubuted
 	Linus
 
-		WHO | WHAT | WHY | WHRER | WHEN
 How to install git?
 	WIndows - https://git-scm.com/ git-bash
 	Linux 
